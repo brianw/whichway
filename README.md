@@ -78,3 +78,11 @@ self.conv4 = nn.Conv2d(in_channels=128, out_channels=128, kernel_size=3)
 We get:
 * 73.8% correct, using 2,000 samples
 * 98.6% correct, using 10,000 samples
+
+## Thinking about the results
+* Our "bigger" model was trained with 2,000 samples and got 87.5% accuracy
+* Our "smaller" model was trained with 10,000 samples and got 98.6% accuracy
+
+This is a toy demonstration model, but in a real-world production scenario a smaller model is cheaper to deploy, manage and run.
+Working to get more (and better) training data can have high ROI.
+
