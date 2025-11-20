@@ -1,0 +1,21 @@
+[project]
+name = "whichway"
+version = "0.1.0"
+description = "Model and training scripts to correct image orientation based on text"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.10.7",
+    "numpy<2",
+    "pillow>=12.0.0",
+    "torch==2.2.2",
+    "torchvision==0.17.2",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.14.5",
+]
+
+[tool.ruff]
+line-length = 120
